@@ -1,0 +1,134 @@
+#basket {
+  margin: 100px 0 10px 0;
+  .basket {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-around;
+    position: relative;
+    &--card {
+      width: 60%;
+      height: 600px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      overflow: scroll;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      padding-left: 0px;
+
+      &__block {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        width: 75%;
+        height: 200px;
+        border-radius: 10px;
+        border: 2px solid #010049;
+        padding: 20px;
+
+        img {
+          object-fit: contain;
+          width: 150px;
+          height: 100%;
+        }
+        &--link {
+          display: flex;
+          flex-direction: column;
+          gap: 20px;
+          h1 {
+            font-weight: 600;
+            font-size: 24px;
+            color: #010049;
+          }
+          h2 {
+            font-weight: 700;
+            font-size: 20px;
+            color: #010049;
+          }
+          &__price {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            width: 100px;
+            height: 22px;
+            border: 2px solid #010049;
+            border-radius: 6px;
+            button {
+              width: 30px;
+              height: 100%;
+              font-size: 22px;
+              border: none;
+              background: #010049;
+              color: white;
+            }
+          }
+          &__delete {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            h4 {
+              font-weight: 700;
+              font-size: 15px;
+              color: #010049;
+            }
+            button {
+              width: 22px;
+              height: 19px;
+              border-radius: 3px;
+              border: none;
+              color: #010049;
+            }
+          }
+        }
+      }
+    }
+
+    &--topp {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      gap: 45px;
+      margin-top: 30px;
+      input {
+        font-size: 24px;
+        padding: 5px 40px 5px 10px;
+        border: none;
+        border-bottom: 2px solid black;
+      }
+      button {
+        font-size: 24px;
+        background: #000;
+        color: white;
+        border-radius: 10px;
+        cursor: pointer;
+        border: none;
+        padding: 12px 40px;
+      }
+    }
+    &--modal {
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      flex-direction: column;
+      gap: 10px;
+      padding: 90px 170px;
+      border-radius: 15px;
+      font-size: 22px;
+      background: rgba(136, 136, 136, 0.409);
+      position: absolute;
+      left: 28%;
+      top: 90px;
+      border: 2px solid black;
+      button {
+        background: #000;
+        padding: 13px 25px;
+        border-radius: 8px;
+        border: none;
+        color: white;
+        cursor: pointer;
+        font-size: 17px;
+      }
+    }
+  }
+}

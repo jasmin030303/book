@@ -1,0 +1,99 @@
+#bookDetails {
+  padding: 30px 0;
+  color: black;
+  .bookDetails {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 30px;
+    img {
+      width: 400px;
+      height: 570px;
+      border-radius: 10px;
+      object-fit: contain;
+    }
+
+    &--bloc {
+      display: flex;
+      align-items: flex-start;
+      justify-content: start;
+      flex-direction: column;
+      gap: 20px;
+      margin-top: 5px;
+      h3 {
+        font-weight: 600;
+        font-size: 36px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #010049;
+      }
+      h2 {
+        font-weight: 700;
+        font-size: 36px;
+        line-height: 100%;
+        color: #010049;
+      }
+      h4 {
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #595959;
+      }
+      &__card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        width: 150px;
+        height: 32px;
+        border: 2px solid #010049;
+        border-radius: 6px;
+        &--icon {
+          width: 30px;
+          height: 100%;
+          font-size: 25px;
+          border: none;
+          background: #010049;
+          color: white;
+        }
+      } 
+      &__text {
+        h2 {
+          font-weight: 600;
+          font-size: 24px;
+          line-height: 100%;
+          letter-spacing: 0%;
+          color: #595959;
+        }
+        h5 {
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 100%;
+          letter-spacing: 0%;
+          color: #3d3d3d;
+          margin-top: 20px;
+          height: 160px;
+        }
+      }
+      &__btn {
+        width: 271px;
+        height: 51px;
+        top: 700px;
+        left: 503px;
+        border-radius: 5px;
+        font-family: Poppins;
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #010049;
+        border: 2px solid #010049;
+        background: none;
+      }
+    }
+    &--nav{
+      margin-top: 35px;
+    }
+  }
+}

@@ -1,0 +1,107 @@
+#header {
+  padding: 20px 0;
+  background: #010049;
+  position: sticky;
+  top: 0;
+  z-index: 99;
+  .header {
+    color: white;
+    &--teg {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      &__search {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+        color: white;
+        &--book {
+          width: 399px;
+          height: 50px;
+          border-radius: 8px;
+          font-size: 20px;
+          position: relative;
+          padding-left: 20px;
+        }
+        &--poisk {
+          position: absolute;
+          top: 34px;
+          right: 300px;
+          color: #a4a4a4;
+          font-size: 30px;
+        }
+        &--icons {
+          display: flex;
+          align-items: center;
+          flex-direction: column;
+          a {
+            color: white;
+          }
+        }
+        &--klick {
+          display: flex;
+          align-items: center;
+          flex-direction: column;
+          a {
+            color: white;
+          }
+        }
+        &--modal {
+          display: flex;
+          align-items: center;
+          backdrop-filter: blur(10px);
+          width: 100%;
+          height: 100vh;
+          top: 0;
+          left: 0;
+          position: fixed;
+          background: #00000079;
+
+          &__modBg {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 20px;
+            width: 400px;
+            height: 300px;
+            background: silver;
+            border-radius: 10px;
+            position: fixed;
+            left: 25%;
+            top: 50%;
+            transform: translate(50%, -40%);
+            &--input {
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              gap: 10px;
+              border-radius: 10px;
+              border: 2px solid black;
+              &__pasword {
+                width: 250px;
+                height: 30px;
+                font-size: 20px;
+                background: none;
+                outline: none;
+                padding: 10px;
+                border: none;
+              }
+              a {
+                color: black;
+                margin-right: 10px;
+              }
+            }
+            button {
+              width: 80px;
+              height: 30px;
+              border-radius: 9px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
